@@ -1,0 +1,23 @@
+Timestamp,SSID,BSSID,Signal,Channel,Security,Encryption,Location
+12-08-2026 00:08,MU_NET,28:70:4e:2c:5c:8a,81%,1,Open,None,SBH-6F
+12-08-2026 22:57,MU_NET,28:70:4e:2c:5c:8a,54%,1,Open,None,SBH-6F
+25-11-2026 04:26,MU_NET,28:70:4e:2c:5c:8a,80%,11,Open,None,SBH-6F
+25-11-2026 04:26,MU_NET,0c:ea:14:ef:80:38,9%,6,Open,None,SBH-1F
+25-11-2026 04:26,MU_NET,0c:ea:14:ef:97:78,10%,6,Open,None,SBH-1F
+25-11-2026 04:26,MU_NET,d0:21:f9:2d:09:da,27%,6,Open,None,SBH-1F
+25-11-2026 04:26,MU_NET,d0:21:f9:27:9d:f2,7%,6,Open,None,SBH-4F
+25-11-2026 04:26,MU_NET,6c:63:f8:6e:f5:65,12%,1,Open,None,SBH-4F
+25-11-2026 04:26,MU_NET,6c:63:f8:ee:5c:6e,8%,1,Open,None,SBH-4F
+25-11-2026 04:26,MU_NET,6c:63:f8:ee:5e:0a,10%,11,Open,None,SBH-2F
+25-11-2026 04:27,MU_NET,28:70:4e:2c:5c:8a,56%,11,Open,None,SBH-2F
+25-11-2026 04:27,MU_NET,0c:ea:14:ef:80:38,9%,6,Open,None,SBH-0F
+25-11-2026 04:27,MU_NET,0c:ea:14:ef:97:78,10%,6,Open,None,SBH-0F
+25-11-2026 04:27,MU_NET,d0:21:f9:2d:09:da,27%,6,Open,None,SBH-0F
+25-11-2026 04:27,MU_NET,d0:21:f9:27:9d:f2,7%,6,Open,None,SBH-3F
+25-11-2026 04:27,MU_NET,6c:63:f8:6e:f5:65,12%,1,Open,None,SBH-3F
+25-11-2026 04:27,MU_NET,6c:63:f8:ee:5c:6e,8%,1,Open,None,SBH-3F
+25-11-2026 04:27,MU_NET,6c:63:f8:ee:5e:0a,10%,11,Open,None,SBH-5F
+25-11-2026 04:28,MU_NET,28:70:4e:2c:5c:8a,80%,11,Open,None,SBH-5F
+25-11-2026 04:41,MU_NET,28:70:4e:2c:5c:8a,80%,11,Open,None,SBH-5F
+25-11-2026 14:50,MU_NET,28:70:4e:2c:5e:fa,88%,6,Open,None,Library
+25-11-2026 14:50,MU_NET,d0:21:f9:2d:0c:9c,33%,6,Open,None,Library
